@@ -26,5 +26,6 @@
 
 # Misc
 
+* Moving all outreach communication to wg-outreach in earnest
 * Setting up wg-outreach meetings this week
 
