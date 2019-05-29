@@ -4,6 +4,7 @@
 * AMP Optimizer now produces valid optimized AMP, outreach coming
 * Continue working on [use-case driven demos](https://amp.dev/about/use-cases) and expand to AMP Stories
 * [AMP for WordPress 1.2](https://amp-wp.org) and AMP Stories for WordPress launching at WordCamp EU
+* WIP: Refresh of AMP validator
 
 # Outreach
 
