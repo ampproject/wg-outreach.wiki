@@ -5,11 +5,19 @@
 
 # Outreach
 
+* amp.dev
+  * infrastructure in place, CI working
+* AMP Roadshow
+  * Berlin and Atlanta next week! Please help promote.
+  * More roadshows in planning. Could need community help.
+* AMP Contributor summit 2019
+  * Details coming soon, planning starting
+
 # Documentation
 
 # Misc
 
-* Google OKRs
+* Google team OKRs
   * Make AMP the easiest way to create fantastic looking, interactive web pages
     * 100.000 people got their inspiration to build even more interactive AMP pages from new use-case driven demos on amp.dev; AMP becomes better through feedback from dev process of demos
     * 25% of all identified new AMP first sites use templates and component styles from amp.dev
